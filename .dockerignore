@@ -1,0 +1,9 @@
+.git
+__pycache__
+*.sqlite3*
+submission
+verification
+*.md
+
+.env
+.env.*
